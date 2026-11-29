@@ -1,12 +1,46 @@
 # Liss Immich — CURRENT
 
-RECORDED_DATE = EVENT_DATE = 2026-11-26
+RECORDED_DATE = 2026-11-29
+EVENT_DATE = 2026-11-28
 ASSIGNMENT_ID = liss-immich-development
-STATE = WAIT_OPERATOR_INSTALL_AND_MAINTAINER_CHECK
+STATE = PARKED
 INTEGRATION_BRANCH = liss
 UPSTREAM_BASELINE = 8303cb117e197c700332b33b61b45314c9cc5bb4
 
-## Current maintainer follow-up (2026-11-26)
+## Installed acceptance and finish
+
+The [operator's installed return](https://github.com/AV-Lex/liss-immich/issues/2#issuecomment-7247426948)
+and [maintainer acceptance and explicit finish decision](https://github.com/AV-Lex/liss-immich/issues/2#issuecomment-7247530768)
+complete this finite D1 stage, including the agreed #16/#17/#26 follow-up.
+Accepted installed release: **v3.3.5 · Liss r2**, exact source
+[`1ccd2f7be2203c0e3b84ae0fe1365b04717c9f6c`](https://github.com/AV-Lex/liss-immich/commit/1ccd2f7be2203c0e3b84ae0fe1365b04717c9f6c),
+tree `dbcfba94a0f1838c20ff0f818f86957e6870e96e`.
+The development owner read the operator receipt and the maintainer returns;
+installed checks are accepted on their reported evidence.
+
+The operator reports matching web/translations and native release inputs,
+worker/HTTPS/source metadata checks, API version 3.3.5, and preserved ledger/media.
+Lex confirmed the visible label in sidebar and About after reload, placement
+toggles from both card and album menus, clear file wording, immediate icon/menu
+refresh on confirmation and unchanged state on cancellation. The task returns
+in [#16](https://github.com/AV-Lex/liss-immich/issues/16#issuecomment-7247532422),
+[#17](https://github.com/AV-Lex/liss-immich/issues/17#issuecomment-7247532582)
+and [#26](https://github.com/AV-Lex/liss-immich/issues/26#issuecomment-7247532254)
+agree with #2. No further fixes were requested; Lex explicitly decided to finish.
+
+Source checks, native update/rollback instructions and their limits remain in
+the [accepted exact handoff](https://github.com/AV-Lex/liss-immich/issues/2#issuecomment-7203215572).
+Earlier recovery/precision/coverage limits remain recorded below; no new
+restore drill or broader live coverage is claimed. Preserve source, results,
+recovery material and local raw evidence.
+
+NEXT_OWNER = **InfraLiss HOME**: after this active run exits, remove only
+`liss-immich-development` from ordinary recurring execution under the existing
+operator assignment and return confirmation to #2. Product PARKED records the
+maintainer's finish decision; actual queue removal remains operator-owned and
+unconfirmed. No further development task is selected.
+
+## Earlier maintainer follow-up (2026-11-26, historical)
 
 The [explicit UI/wording request](https://github.com/AV-Lex/liss-immich/issues/16#issuecomment-7201231879)
 and [visible Liss version request #26](https://github.com/AV-Lex/liss-immich/issues/26)
@@ -302,14 +336,13 @@ concrete findings and deliver any agreed fixes through installation and verifica
 While interactive verification is pending, do not select unrelated backlog or repeat an
 unchanged empty/blocker report. The assignment is not PARKED.
 
-## Finish condition
+## Finish condition (fulfilled)
 
-After successful actual installation and verification, ask the maintainer
-whether concrete follow-up fixes remain and record the answer in #2. Complete
-any agreed fixes and verify their installed result. Only the maintainer's explicit
-decision to finish after those steps permits PARKED and a removal request after
-the active run ends. Source merge, handoff or issue closure alone is insufficient.
-Preserve source, results and recovery material.
+Actual installation, verification, the agreed fixes and their installed acceptance
+are complete on the reported evidence linked above. The maintainer's explicit
+finish decision authorizes PARKED and a removal request after the active run ends.
+The earlier waiting states below the finish receipt are historical. Preserve
+source, results and recovery material; InfraLiss owns queue-removal confirmation.
 
 Branch policy and source entry: [LISS_FORK.md](LISS_FORK.md).
 Task detail and history stay in the existing issues.
